@@ -59,7 +59,7 @@ export default function LandingPage() {
 
   <div id="hero" data-section="hero">
       <HeroOverlayTestimonial
-      title="Mastering the Art of Interior Engineering"
+      title="ديكورايز "
       description="Decorize U bridges the gap between sophisticated aesthetics and structural precision for high-end residential and commercial spaces."
       testimonials={[
         {
